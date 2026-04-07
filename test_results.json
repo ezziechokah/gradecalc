@@ -1,0 +1,72 @@
+{
+    "generated_at": "2026-04-01T22:24:32.116700",
+    "subjects": [
+        "Mathematics",
+        "English",
+        "Physics",
+        "Chemistry",
+        "Computer Science"
+    ],
+    "students": [
+        {
+            "name": "John Otieno",
+            "reg_no": "CS/001/24",
+            "marks": {
+                "Mathematics": 85,
+                "English": 78,
+                "Physics": 92,
+                "Chemistry": 88,
+                "Computer Science": 90
+            },
+            "total": 433,
+            "average": 86.6,
+            "grade": "A",
+            "remark": "Excellent"
+        },
+        {
+            "name": "Mary Wanjiku",
+            "reg_no": "CS/002/24",
+            "marks": {
+                "Mathematics": 72,
+                "English": 68,
+                "Physics": 75,
+                "Chemistry": 70,
+                "Computer Science": 82
+            },
+            "total": 367,
+            "average": 73.4,
+            "grade": "A",
+            "remark": "Excellent"
+        },
+        {
+            "name": "Peter Omondi",
+            "reg_no": "CS/003/24",
+            "marks": {
+                "Mathematics": 45,
+                "English": 52,
+                "Physics": 48,
+                "Chemistry": 55,
+                "Computer Science": 60
+            },
+            "total": 260,
+            "average": 52.0,
+            "grade": "C",
+            "remark": "Good"
+        },
+        {
+            "name": "Grace Muthoni",
+            "reg_no": "CS/004/24",
+            "marks": {
+                "Mathematics": 35,
+                "English": 42,
+                "Physics": 38,
+                "Chemistry": 40,
+                "Computer Science": 45
+            },
+            "total": 200,
+            "average": 40.0,
+            "grade": "D",
+            "remark": "Pass"
+        }
+    ]
+}
